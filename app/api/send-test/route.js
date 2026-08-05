@@ -1,7 +1,8 @@
 import { NextResponse } from "next/server";
 import { sendWhatsAppMessage } from "../../../lib/bot";
 
-const TEST_TARGET_NUMBER = "923040944242";
+const TEST_TARGET_NUMBER = process.env.TEST_TARGET_NUMBER || "923040944242"; // Replace with your test number
+
 
 export async function GET() {
   try {
